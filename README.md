@@ -24,7 +24,7 @@
 2015 ──┤    everis/NTT Data — Solutions Assistant (2yr) — Fintech
        │     Java J2EE, C, C#, AngularJS, Oracle/SQL Server, SOAP/REST, TDD
        │
-       ├── Finametrix — Senior Full Stack (5mo) — Microservices from zero
+2017 ──┤    Finametrix — Senior Full Stack (5mo) — Microservices from zero
        │     Node.js + MongoDB, TDD, Jenkins, Docker, Next.js, Puppeteer
        │
 2018 ──┤    Acquired by Allfunds
