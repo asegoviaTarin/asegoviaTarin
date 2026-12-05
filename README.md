@@ -1,36 +1,39 @@
-### Hi there 👋
+<div align="center">
 
-<!--
-**asegoviaTarin/asegoviaTarin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Alberto Segovia Tarín
 
-Here are some ideas to get you started:
+### Multimedia Engineer · Full-stack Developer
 
-- 🔭 I’m currently working on full stack projects at Allfunds
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**I turn ideas into digital experiences—bringing together code, design and technology.**
 
-<p><em>Multimedia engineer <a href="https://www.uv.es/">University of Valencia</a>
-</br>Fullstack developer at <a href="https://allfunds.com/">Allfunds</a>
-</em></p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alberto-segovia-tar%C3%ADn-29a995101/)
+[![University of Valencia](https://img.shields.io/badge/University_of_Valencia-Alumni-9B1C31?style=for-the-badge)](https://www.uv.es/)
 
+</div>
 
-[![Linkedin: albertosegovia](https://img.shields.io/badge/-albertoSegovia-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/alberto-segovia-tarín-29a995101)](https://www.linkedin.com/in/alberto-segovia-tarín-29a995101)
+---
 
-## A little more about me 🤓 ...  
+## What I enjoy building
 
-```javascript
-const Alberto = {
-  code: [Javascript, Java, HTML, CSS, SQL, C++],
-  tools: [Node, Angular, Docker, AWS, MongoDB],
-  IDE: [VSCode],
-  architecture: ['microservices'],
-  challenge: 'I'm developing games for ios and android devices',
-  currentlyLearning: [AWS, DevOps, Kubernetes]
-}
-```
+Web applications, interactive experiences and products where a thoughtful user experience meets solid engineering. My multimedia background helps me look at software from both sides: how it works and how it feels to use.
+
+## My toolkit
+
+| Area | Technologies |
+|---|---|
+| **Languages** | JavaScript, Java, HTML, CSS, SQL, C++ |
+| **Frontend** | Angular |
+| **Backend & data** | Node.js, MongoDB |
+| **Cloud & infrastructure** | AWS, Docker |
+| **Interests** | Microservices, mobile game development, DevOps, Kubernetes |
+
+## A bit about me
+
+- 🎓 Multimedia Engineer, University of Valencia
+- 💻 Full-stack developer
+- 🧩 I enjoy connecting engineering with visual and interactive design
+- 🌱 Exploring cloud, DevOps and Kubernetes
+
+## Find me online
+
+[LinkedIn](https://www.linkedin.com/in/alberto-segovia-tar%C3%ADn-29a995101/) · [University of Valencia](https://www.uv.es/)
