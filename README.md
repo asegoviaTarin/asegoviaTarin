@@ -23,7 +23,7 @@
        │
        └── Allfunds (Scale-up → Enterprise) ──► 9+ years & counting
             ├── Tech Lead: team, hiring, mentoring, PR reviews, estimation
-            ├── MERN Stack: React/Next.js + Node.js/Express + MongoDB
+            ├── MERN Stack: React + Node.js/Express + MongoDB
             ├── Cloud Native: AWS (EKS, VPC, IAM), Terraform, GitOps
             ├── Migration: Led Azure → AWS for international product
             ├── Messaging: RabbitMQ, async architecture
@@ -36,7 +36,7 @@
 
 | Domain | Weapons of Choice |
 |--------|-------------------|
-| **Frontend** | `React` `Next.js` `TypeScript` `AngularJS` `HTML/CSS` `LESS` |
+| **Frontend** | `React` `JavaScript` |
 | **Backend** | `Node.js` `Express` `MongoDB` `REST` `Microservices` |
 | **Cloud & Infra** | `AWS (EKS)` `Terraform` `Docker` `Kubernetes` `VPC/IAM` |
 | **Data & Messaging** | `MongoDB` (advanced modeling) `RabbitMQ` `Redis` |
@@ -52,7 +52,20 @@
 | **wedding-challenge** | Interactive wedding game + real-time leaderboard | `React` `Vite` `Firebase` |
 | **invitacion-boda** | Elegant wedding invitation PWA | `Vite` `Tailwind` |
 
-> Both are personal/private repositories — built for real events, polished for production.
+> Built for real events, polished for production.
+
+---
+
+## 🧠 Living on the Bleeding Edge
+
+**I don't just follow tech — I stress-test it before it hits prod.**
+
+- **AI-first workflow**: I'm subscribed to 15+ AI newsletters (The Batch, TLDR AI, Import AI, Ben's Bites...), follow every major lab on X (OpenAI, Anthropic, Google DeepMind, xAI, Mistral), and integrate new models into my daily dev loop *the week they drop*. You're looking at a live example — this profile was refined with **Codex CLI** (OpenAI's coding agent).
+- **Model omnivore**: GPT-4o, Claude 3.5 Sonnet, Gemini 1.5, Llama 3.1, Qwen2.5, Phi-3 — I run them, benchmark them, break them, and pick the right tool per task. No loyalty to vendors, only to outcomes.
+- **Early adopter tax paid**: I've burned weekends on beta APIs, broken CLI tools, and half-documented SDKs so my team doesn't have to. That's the job.
+- **Newsletter → PR pipeline**: If it's in my inbox on Tuesday, there's a spike branch by Friday.
+
+> **Signal > Noise.** I filter 500+ AI/dev updates/week down to the 3 that actually change how we ship.
 
 ---
 
@@ -73,10 +86,10 @@ open_to:
   - "Cloud Native / Platform Engineering"
   - "Complex domain modeling (fintech, gaming, devtools)"
   - "Mentoring & growing engineering teams"
-  - "Speaking: Kubernetes, Node.js, Homebrew, Career growth"
+  - "Speaking: Kubernetes, Node.js, AI-assisted dev, Career growth"
 
 preferred_stack:
-  - "MERN + TypeScript"
+  - "React + Node.js/Express + MongoDB (MERN)"
   - "Kubernetes (EKS/GKE) + Terraform"
   - "AWS / GCP"
   - "Observability: Prometheus, Grafana, OpenTelemetry"
