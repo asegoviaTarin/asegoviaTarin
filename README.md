@@ -78,6 +78,38 @@
 
 ---
 
+## 📚 Foundation (Early Career)
+
+<details>
+<summary><b>Click to expand — Education & First Roles</b></summary>
+
+### 🎓 Education
+
+**Universitat de València** — *Engineering Degree, Development of Websites, Digital/Multimedia Content & IT Resources*  
+**2011 – 2015** · Grade: **8.15/10**  
+Specialized in graphics programming & multimedia: C++, Java, SQL, software engineering, VR/AR engines, multimodal interaction.
+
+---
+
+### 💼 Early Experience
+
+**everis (NTT Data)** — *Solutions Assistant*  
+**Sep 2015 – Aug 2017 · 2 yrs** · Valencia, Spain  
+International fintech project.
+- Web: HTML/Bootstrap, Sass, JavaScript (AngularJS)
+- Backend: Java J2EE, C, C#, microservices, containers, web services (SOAP/REST)
+- Databases: Oracle, SQL Server, MySQL
+- Tools: Git, JIRA, Agile, TDD, clean code
+
+**ARTEC** — *Junior Developer*  
+**Nov 2014 – Jan 2015 · 3 mos** · Valencia, Spain  
+Augmented reality projects with **Unity 3D**.
+- JIRA, Subversion, Unity, Unreal Engine, Processing
+
+</details>
+
+---
+
 ## 💬 Let's Connect
 
 ```yaml
