@@ -27,10 +27,11 @@
        ├── Finametrix — Senior Full Stack (5mo) — Microservices from zero
        │     Node.js + MongoDB, TDD, Jenkins, Docker, Next.js, Puppeteer
        │
-2018 ──┤    📰 Acquired by Allfunds (FTAdviser)
+2018 ──┤    Acquired by Allfunds
        │
        └── Allfunds — Full Stack / Tech Lead (9+ yr) · Valencia
             ├── Tech Lead: team, hiring, mentoring, PR reviews, estimation
+            ├── Client-facing: translate business needs into actionable product tasks
             ├── MERN Stack: React + Node.js/Express + MongoDB
             ├── Cloud Native: AWS (EKS, VPC, IAM), Terraform, GitOps
             ├── Migration: Led Azure → AWS for international product
