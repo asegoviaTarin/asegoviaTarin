@@ -13,15 +13,6 @@
 
 ---
 
-## 🎮 The "Side Quest" That Defines Me
-
-By day: **Tech Lead at Allfunds** — leading a team, architecting cloud infra (K8s, AWS, Terraform), bridging business & engineering.  
-By night: **Nintendo Switch homebrew hacker** — building `nxnative` (run Switch games natively on Apple Silicon via Metal) and `4NXCI` (XCI→NSP converter).
-
-> Same mindset: **reverse-engineer constraints, build elegant abstractions, ship.**
-
----
-
 ## 🚀 Journey So Far
 
 ```
@@ -51,18 +42,17 @@ By night: **Nintendo Switch homebrew hacker** — building `nxnative` (run Switc
 | **Data & Messaging** | `MongoDB` (advanced modeling) `RabbitMQ` `Redis` |
 | **CI/CD & Quality** | `Jenkins` `Git` `Jira` `SonarQube` `Jest (TDD)` |
 | **Leadership** | Team Lead · Mentoring · Code Review · Hiring · Scrum |
-| **Experimental** | `Rust` `Metal/MetalSL` `C` `Python` `Switch Homebrew` |
 
 ---
 
-## 🏆 Featured Quests
+## 🔒 Personal Projects (Private Repos)
 
-| Project | What | Stack | Status |
-|---------|------|-------|--------|
-| **[nxnative](https://github.com/seedds/nxnative)** | Run Switch games natively on Apple Silicon (NSO→Metal) | `Rust` `Python` `C` `Metal` | 🚀 Active |
-| **[4NXCI](https://github.com/asegoviaTarin/4NXCI)** | XCI → NSP converter (hactool-based) | `C` `mbedTLS` | ✅ Stable |
-| **wedding-challenge** | Interactive wedding game + real-time leaderboard | `React` `Vite` `Firebase` | 🎉 Shipped |
-| **invitacion-boda** | Elegant wedding invitation PWA | `Vite` `Tailwind` | 💍 Live |
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **wedding-challenge** | Interactive wedding game + real-time leaderboard | `React` `Vite` `Firebase` |
+| **invitacion-boda** | Elegant wedding invitation PWA | `Vite` `Tailwind` |
+
+> Both are personal/private repositories — built for real events, polished for production.
 
 ---
 
