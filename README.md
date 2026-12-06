@@ -6,7 +6,7 @@
 
 I connect client needs, product knowledge, and hands-on engineering to turn complex requirements into clear, feasible work for software teams.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alberto-segovia-tar%C3%ADn-29a995101/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/albertosegovia-tech/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/asegoviaTarin)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:axseta@gmail.com)
 
