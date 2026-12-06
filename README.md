@@ -1,126 +1,81 @@
 <div align="center">
 
-# 👋 Alberto Segovia Tarín
+# Alberto Segovia Tarín
 
-### **Full Stack Developer · Tech Lead · Cloud Native**  
-*Turning complex problems into clean architecture since 2015*
+### Tech Lead · Full Stack Engineer · Fintech Product Delivery
+
+I connect client needs, product knowledge, and hands-on engineering to turn complex requirements into clear, feasible work for software teams.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alberto-segovia-tar%C3%ADn-29a995101/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/asegoviaTarin)
-[![Email](https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge&logo=gmail)](mailto:axseta@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:axseta@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 Journey So Far
+## What I Do
 
-```
-2011 ──┬── UV: Engineering (Web/Multimedia) — Grade 8.15/10
-       │     C++, Java, SQL, VR/AR engines, multimodal interaction
-       │
-2014 ──┤    ARTEC — Junior Dev (3mo) — Unity 3D, AR, Unreal Engine
-       │
-2015 ──┤    everis/NTT Data — Solutions Assistant (2yr) — Fintech
-       │     Java J2EE, C, C#, AngularJS, Oracle/SQL Server, SOAP/REST, TDD
-       │
-2017 ──┤    Finametrix — Senior Full Stack (5mo) — Microservices from zero
-       │     Node.js + MongoDB, TDD, Jenkins, Docker, Next.js, Puppeteer
-       │
-2018 ──┤    Acquired by Allfunds
-       │
-       └── Allfunds — Full Stack / Tech Lead (9+ yr) · Valencia
-            ├── Tech Lead: team, hiring, mentoring, PR reviews, estimation
-            ├── Client-facing: translate business needs into actionable product tasks
-            ├── MERN Stack: React + Node.js/Express + MongoDB
-            ├── Cloud Native: AWS (EKS, VPC, IAM), Terraform, GitOps
-            ├── Migration: Led Azure → AWS for international product
-            ├── Messaging: RabbitMQ, async architecture
-            └── DevOps: Jenkins, Docker, CI/CD pipelines
-```
+I am a hands-on technical lead with full-stack engineering experience and deep functional knowledge of **NextPortfolio**. My work sits at the intersection of clients, product, and engineering: I help clarify what clients need, assess what the product can support, and translate requirements into actionable work for the team.
 
----
+I continue to contribute directly to complex engineering tasks while guiding technical decisions, supporting the team, and improving how we build and deliver software.
 
-## 🛠 Arsenal
+## Current Role
 
-| Domain | Weapons of Choice |
-|--------|-------------------|
-| **Frontend** | `React` `JavaScript` |
-| **Backend** | `Node.js` `Express` `MongoDB` `REST` `Microservices` |
-| **Cloud & Infra** | `AWS (EKS)` `Terraform` `Docker` `Kubernetes` `VPC/IAM` |
-| **Data & Messaging** | `MongoDB` (advanced modeling) `RabbitMQ` `Redis` |
-| **CI/CD & Quality** | `Jenkins` `Git` `Jira` `SonarQube` `Jest (TDD)` |
-| **Leadership** | Team Lead · Mentoring · Code Review · Hiring · Scrum |
+### Full Stack Engineer & Tech Lead · Allfunds
 
----
+- Lead the technical work of the team while remaining hands-on with complex development tasks.
+- Join client meetings to understand needs, clarify requirements, and turn them into actionable engineering tasks.
+- Apply deep product and business knowledge of NextPortfolio to assess feasibility, explain constraints, and shape practical solutions.
+- Conduct candidate interviews, including introductory conversations and technical assessments, as part of the team's hiring process.
+- Help the team evaluate AI-assisted development tools and automate parts of the engineering workflow.
+- Support engineering quality through technical guidance, code reviews, mentoring, and estimation.
 
-## 🔒 Personal Projects (Private Repos)
+## Technical Focus
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **wedding-challenge** | Interactive wedding game + real-time leaderboard | `React` `Vite` `Firebase` |
-| **invitacion-boda** | Elegant wedding invitation PWA | `Vite` `Tailwind` |
+| Area | Technologies and practices |
+| --- | --- |
+| Frontend | `React` · `JavaScript` · `Next.js` |
+| Backend | `Node.js` · `Express` · `MongoDB` · `REST APIs` · `Microservices` |
+| Cloud & infrastructure | `AWS` · `EKS` · `Terraform` · `Docker` · `Kubernetes` · `GitOps` |
+| Data & messaging | `MongoDB` · `RabbitMQ` · `Redis` · Asynchronous architecture |
+| Delivery & quality | `Jenkins` · `CI/CD` · `Jest` · `TDD` · `SonarQube` |
+| Technical leadership | Team leadership · Mentoring · Hiring interviews · Code review · Estimation |
 
-> Built for real events, polished for production.
+## Career
 
----
+- **Allfunds** — Full Stack Engineer / Tech Lead; fintech product development, technical leadership, client-facing requirements, and cloud-native engineering.
+- **Finametrix** — Senior Full Stack Developer; helped build microservices using Node.js and MongoDB, with automated testing and CI/CD.
+- **everis / NTT DATA** — Solutions Assistant; fintech projects using Java, C#, AngularJS, Oracle, SQL Server, and SOAP/REST services.
+- **ARTEC** — Junior Developer; Unity 3D, augmented reality, and Unreal Engine.
 
-## 🧠 Living on the Bleeding Edge
+Earlier in my career, I studied Web and Multimedia Engineering at the University of Valencia (UV), working with C++, Java, SQL, and VR/AR technologies.
 
-**I don't just follow tech — I stress-test it before it hits prod.**
+## AI and Engineering Effectiveness
 
-- **AI-first workflow**: 15+ AI newsletters (The Batch, TLDR AI, Import AI, Ben's Bites...), follow every major lab on X (OpenAI, Anthropic, Google DeepMind, xAI, Mistral), integrate new models into my dev loop *the week they drop*. This profile was refined with **Codex CLI** (OpenAI's coding agent).
-- **Model omnivore**: GPT-4o, Claude 3.5 Sonnet, Gemini 1.5, Llama 3.1, Qwen2.5, Phi-3 — run, benchmark, break, pick the right tool per task. No vendor loyalty, only outcomes.
-- **Early adopter tax paid**: Beta APIs, broken CLIs, half-documented SDKs — weekends burned so my team doesn't have to.
-- **Newsletter → PR pipeline**: In inbox Tuesday → spike branch Friday.
+I keep the team informed about practical developments in AI-assisted software engineering and look for useful ways to apply them in our day-to-day work. I also work to automate repetitive parts of the development process so the team can spend more time on engineering problems that need human judgment.
 
-> **Signal > Noise.** I filter 500+ AI/dev updates/week down to the 3 that actually change how we ship.
+## Selected Engineering Work
 
----
-
-## 🧭 Currently Exploring
-
-- **GitOps & Platform Engineering** — ArgoCD, Crossplane, developer self-service
-- **Rust for infra tooling** — replacing bash/scripts with type-safe CLIs
-- **WebGPU / WebAssembly** — bringing native graphics to the browser
-- **Technical writing** — sharing "how it works" deep-dives
-
----
-
-## 💬 Let's Connect
-
-```yaml
-open_to:
-  - "Technical leadership roles (Staff/Principal/EM)"
-  - "Cloud Native / Platform Engineering"
-  - "Complex domain modeling (fintech, gaming, devtools)"
-  - "Mentoring & growing engineering teams"
-  - "Speaking: Kubernetes, Node.js, AI-assisted dev, Career growth"
-
-preferred_stack:
-  - "React + Node.js/Express + MongoDB (MERN)"
-  - "Kubernetes (EKS/GKE) + Terraform"
-  - "AWS / GCP"
-  - "Observability: Prometheus, Grafana, OpenTelemetry"
-```
+- Led the Azure-to-AWS migration for an international product.
+- Built and maintained full-stack fintech services using React, Node.js, and MongoDB.
+- Worked with cloud infrastructure, messaging, and CI/CD using AWS, Kubernetes, Terraform, RabbitMQ, Jenkins, and Docker.
 
 ---
 
 <div align="center">
 
-**"Code is not just syntax — it's architecture, team, and delivery."**
-
-*Built with 💻, ☕, and late-night debugging sessions*
+**Product understanding. Technical judgment. Hands-on delivery.**
 
 </div>
 
 ---
 
 <details>
-<summary>📊 <b>GitHub Stats</b> (auto-updated)</summary>
+<summary>GitHub activity</summary>
 
 ![Alberto's GitHub stats](https://github-readme-stats.vercel.app/api?username=asegoviaTarin&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=asegoviaTarin&layout=compact&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asegoviaTarin&layout=compact&theme=tokyonight&hide_border=true)
 
 </details>
